@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ahmed Belal — Flutter Mobile Developer and Backend Developer (.NET)">
+  <defs>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E86A33" />
+      <stop offset="50%" stop-color="#E5A93C" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+    <radialGradient id="copperGlow" cx="14%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#E86A33" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="88%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="80%" cy="85%" r="32%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#f4efe6" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="300" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="300" rx="20" fill="#09090b" />
+    <rect width="1200" height="300" fill="url(#grid)" />
+    <rect width="1200" height="300" fill="url(#copperGlow)" />
+    <rect width="1200" height="300" fill="url(#amberGlow)" />
+    <rect width="1200" height="300" fill="url(#emeraldGlow)" />
+
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)" />
+
+    <!-- Availability pill -->
+    <rect x="52" y="34" width="464" height="30" rx="15" fill="#14261E" fill-opacity="0.72" stroke="#22C55E" stroke-opacity="0.42" stroke-width="1" />
+    <circle cx="71" cy="49" r="4.5" fill="#22C55E" />
+    <circle cx="71" cy="49" r="8" fill="#22C55E" fill-opacity="0.2" />
+    <text x="86" y="53" fill="#e2f7ea" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1">OPEN TO FULL-TIME &amp; FREELANCE · ALEXANDRIA, EGYPT</text>
+
+    <!-- Main title & role -->
+    <text x="52" y="130" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">AHMED BELAL</text>
+    <text x="52" y="168" fill="#E86A33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600">Flutter Mobile Developer</text>
+    <text x="307" y="168" fill="#787268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">|</text>
+    <text x="326" y="168" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600">Backend Developer (.NET / ASP.NET Core)</text>
+
+    <!-- Right-side terminal card -->
+    <rect x="812" y="38" width="336" height="142" rx="14" fill="#111114" fill-opacity="0.95" stroke="#2f2f35" stroke-width="1" />
+    <rect x="812" y="38" width="336" height="30" rx="14" fill="#18181c" />
+    <rect x="812" y="54" width="336" height="14" fill="#18181c" />
+    <line x1="812" y1="68" x2="1148" y2="68" stroke="#27272a" stroke-width="1" />
+    <circle cx="831" cy="53" r="4.5" fill="#E86A33" />
+    <circle cx="847" cy="53" r="4.5" fill="#E5A93C" />
+    <circle cx="863" cy="53" r="4.5" fill="#22C55E" />
+    <text x="1132" y="57" text-anchor="end" fill="#787268" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">profile.api</text>
+
+    <text x="832" y="96" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5" font-weight="700">GET</text>
+    <text x="866" y="96" fill="#f4efe6" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12.5">/api/v1/profile</text>
+    <text x="1130" y="96" text-anchor="end" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">200 OK</text>
+
+    <text x="832" y="124" fill="#b6afa3" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">Clean Arch · BLoC · EF Core</text>
+    <text x="832" y="145" fill="#E5A93C" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">SignalR · SQL Server · Firebase</text>
+    <text x="832" y="166" fill="#787268" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11">status: "shipping production code"</text>
+
+    <!-- Bottom 4-cell telemetry bar -->
+    <rect x="52" y="206" width="1096" height="70" rx="14" fill="#111114" stroke="#27272a" stroke-width="1" />
+    <line x1="326" y1="220" x2="326" y2="262" stroke="#27272a" stroke-width="1" />
+    <line x1="600" y1="220" x2="600" y2="262" stroke="#27272a" stroke-width="1" />
+    <line x1="874" y1="220" x2="874" y2="262" stroke="#27272a" stroke-width="1" />
+
+    <text x="78" y="236" fill="#E86A33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">100K+</text>
+    <text x="78" y="258" fill="#b6afa3" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">Store Downloads &amp; Users</text>
+
+    <text x="352" y="236" fill="#E5A93C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">3+ Yrs</text>
+    <text x="352" y="258" fill="#b6afa3" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">Mobile &amp; .NET Production</text>
+
+    <text x="626" y="236" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800">9+</text>
+    <text x="626" y="258" fill="#b6afa3" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">Live Apps &amp; REST APIs</text>
+
+    <text x="900" y="236" fill="#22C55E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">Flutter ⇄ .NET 11</text>
+    <text x="900" y="258" fill="#b6afa3" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5">Full-Stack Architecture</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="20" fill="none" stroke="#27272a" stroke-width="1" />
+</svg>
