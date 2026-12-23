@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Dual-Track Engineering Stack">
+  <defs>
+    <radialGradient id="col1Glow" cx="15%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#E86A33" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0d0d10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="col2Glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0d0d10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="col3Glow" cx="85%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#0d0d10" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="c1"><rect x="0" y="0" width="386" height="250" rx="16" /></clipPath>
+    <clipPath id="c2"><rect x="407" y="0" width="386" height="250" rx="16" /></clipPath>
+    <clipPath id="c3"><rect x="814" y="0" width="386" height="250" rx="16" /></clipPath>
+  </defs>
+
+  <!-- Column 1: Mobile & Flutter -->
+  <g clip-path="url(#c1)">
+    <rect x="0" y="0" width="386" height="250" rx="16" fill="#0d0d10" />
+    <rect x="0" y="0" width="386" height="250" fill="url(#col1Glow)" />
+    <rect x="0" y="0" width="386" height="3" fill="#E86A33" />
+
+    <text x="24" y="34" fill="#E86A33" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">01 · MOBILE &amp; FLUTTER</text>
+    <text x="24" y="56" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Cross-platform iOS &amp; Android engineering</text>
+    <line x1="24" y1="70" x2="362" y2="70" stroke="#27272a" stroke-width="1" />
+
+    <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#f4efe6">
+      <rect x="24" y="88" width="90" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="69" y="109" text-anchor="middle">Flutter</text>
+      <rect x="124" y="88" width="66" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="157" y="109" text-anchor="middle">Dart</text>
+      <rect x="200" y="88" width="128" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="264" y="109" text-anchor="middle">BLoC / Cubit</text>
+
+      <rect x="24" y="130" width="96" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="72" y="151" text-anchor="middle">Riverpod</text>
+      <rect x="130" y="130" width="68" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="164" y="151" text-anchor="middle">GetX</text>
+      <rect x="208" y="130" width="64" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="240" y="151" text-anchor="middle">Dio</text>
+      <rect x="282" y="130" width="68" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="316" y="151" text-anchor="middle">Hive</text>
+
+      <rect x="24" y="172" width="84" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="66" y="193" text-anchor="middle">Sqflite</text>
+      <rect x="118" y="172" width="118" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="177" y="193" text-anchor="middle">AR RTL / EN</text>
+      <rect x="246" y="172" width="108" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="300" y="193" text-anchor="middle">Biometrics</text>
+    </g>
+    <text x="24" y="229" fill="#787268" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">Material 3 · Deep Links · DevTools · Tests</text>
+  </g>
+  <rect x="0.5" y="0.5" width="385" height="249" rx="16" fill="none" stroke="#27272a" stroke-width="1" />
+
+  <!-- Column 2: Backend & .NET 11 -->
+  <g clip-path="url(#c2)">
+    <rect x="407" y="0" width="386" height="250" rx="16" fill="#0d0d10" />
+    <rect x="407" y="0" width="386" height="250" fill="url(#col2Glow)" />
+    <rect x="407" y="0" width="386" height="3" fill="#22C55E" />
+
+    <text x="431" y="34" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">02 · BACKEND &amp; .NET 11</text>
+    <text x="431" y="56" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Concurrent APIs, real-time hubs &amp; SQL</text>
+    <line x1="431" y1="70" x2="769" y2="70" stroke="#27272a" stroke-width="1" />
+
+    <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#f4efe6">
+      <rect x="431" y="88" width="54" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="458" y="109" text-anchor="middle">C#</text>
+      <rect x="495" y="88" width="84" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="537" y="109" text-anchor="middle">.NET 11</text>
+      <rect x="589" y="88" width="136" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="657" y="109" text-anchor="middle">ASP.NET Core</text>
+
+      <rect x="431" y="130" width="90" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="476" y="151" text-anchor="middle">EF Core</text>
+      <rect x="531" y="130" width="118" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="590" y="151" text-anchor="middle">SQL Server</text>
+      <rect x="659" y="130" width="86" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="702" y="151" text-anchor="middle">SignalR</text>
+
+      <rect x="431" y="172" width="94" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="478" y="193" text-anchor="middle">JWT Auth</text>
+      <rect x="535" y="172" width="84" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="577" y="193" text-anchor="middle">Serilog</text>
+      <rect x="629" y="172" width="138" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="698" y="193" text-anchor="middle">Scalar OpenAPI</text>
+    </g>
+    <text x="431" y="229" fill="#787268" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">FluentValidation · LINQ · RowVersion · v1</text>
+  </g>
+  <rect x="407.5" y="0.5" width="385" height="249" rx="16" fill="none" stroke="#27272a" stroke-width="1" />
+
+  <!-- Column 3: Cloud, Payments & CI/CD -->
+  <g clip-path="url(#c3)">
+    <rect x="814" y="0" width="386" height="250" rx="16" fill="#0d0d10" />
+    <rect x="814" y="0" width="386" height="250" fill="url(#col3Glow)" />
+    <rect x="814" y="0" width="386" height="3" fill="#E5A93C" />
+
+    <text x="838" y="34" fill="#E5A93C" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">03 · CLOUD, PAYMENTS &amp; CI/CD</text>
+    <text x="838" y="56" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Security rules, gateways &amp; store releases</text>
+    <line x1="838" y1="70" x2="1176" y2="70" stroke="#27272a" stroke-width="1" />
+
+    <g font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#f4efe6">
+      <rect x="838" y="88" width="94" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="885" y="109" text-anchor="middle">Firebase</text>
+      <rect x="942" y="88" width="102" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="993" y="109" text-anchor="middle">Supabase</text>
+      <rect x="1054" y="88" width="118" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="1113" y="109" text-anchor="middle">FCM HTTP v1</text>
+
+      <rect x="838" y="130" width="118" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="897" y="151" text-anchor="middle">Fawry · Tap</text>
+      <rect x="966" y="130" width="180" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="1056" y="151" text-anchor="middle">Banque Misr · Stripe</text>
+
+      <rect x="838" y="172" width="106" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="891" y="193" text-anchor="middle">Codemagic</text>
+      <rect x="954" y="172" width="96" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="1002" y="193" text-anchor="middle">Fastlane</text>
+      <rect x="1060" y="172" width="114" height="32" rx="8" fill="#18181d" stroke="#2d2d35" />
+      <text x="1117" y="193" text-anchor="middle">GH Actions</text>
+    </g>
+    <text x="838" y="229" fill="#787268" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">Firestore Rules · Xcode · TestFlight · Play</text>
+  </g>
+  <rect x="814.5" y="0.5" width="385" height="249" rx="16" fill="none" stroke="#27272a" stroke-width="1" />
+</svg>

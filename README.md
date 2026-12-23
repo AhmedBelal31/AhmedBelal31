@@ -12,71 +12,105 @@
 
 <p>
   <a href="https://ahmedbelal31.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Live%20Portfolio-ahmedbelal31.github.io-E86A33?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ahmedbelal31.github.io-E86A33?style=for-the-badge&labelColor=111114&logo=googlechrome&logoColor=E86A33" alt="Live Portfolio" />
   </a>
   <a href="https://ahmedbelal31.github.io/portfolio/Ahmed_Belal_(Flutter_Developer).pdf">
-    <img src="https://img.shields.io/badge/CV-Flutter%20Mobile%20(PDF)-111114?style=for-the-badge&logo=flutter&logoColor=54C5F8" alt="Flutter Mobile CV" />
+    <img src="https://img.shields.io/badge/FLUTTER%20CV-PDF-18181c?style=for-the-badge&labelColor=111114&logo=flutter&logoColor=54C5F8" alt="Flutter Mobile CV" />
   </a>
   <a href="https://ahmedbelal31.github.io/portfolio/Ahmed_Belal_(Backend_.NET_Developer).pdf">
-    <img src="https://img.shields.io/badge/CV-Backend%20.NET%20(PDF)-111114?style=for-the-badge&logo=dotnet&logoColor=22C55E" alt="Backend .NET CV" />
+    <img src="https://img.shields.io/badge/.NET%20BACKEND%20CV-PDF-18181c?style=for-the-badge&labelColor=111114&logo=dotnet&logoColor=22C55E" alt="Backend .NET CV" />
   </a>
   <a href="https://www.linkedin.com/in/ahmedbelal31">
-    <img src="https://img.shields.io/badge/LinkedIn-ahmedbelal31-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-ahmedbelal31-18181c?style=for-the-badge&labelColor=111114&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="mailto:ahmedbelal1.exe@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ahmedbelal1.exe%40gmail.com-E5A93C?style=for-the-badge&logo=gmail&logoColor=09090b" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-18181c?style=for-the-badge&labelColor=111114&logo=gmail&logoColor=E5A93C" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AhmedBelal31&color=E86A33&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AhmedBelal31&color=E86A33&labelColor=111114&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-## About Me
-
-```ts
-const ahmedBelal = {
-  location: "Alexandria, Egypt",
-  currentRole: "Flutter Developer @ CodenessLab (+ Freelance)",
-  education: "B.Sc. Computer Science — Menoufia University (GPA 3.1/4.0 · Grad Project: Excellent)",
-  tracks: [
-    "Flutter Mobile Developer (iOS & Android · 3+ yrs production · 100K+ users)",
-    "Backend Developer (.NET 11 / ASP.NET Core · EF Core · SQL Server · SignalR)",
-  ],
-  latestDiploma: "ASP.NET Core API Diploma — Metigator",
-  principles: ["Clean Architecture", "SOLID", "Optimistic Concurrency", "Automated CI/CD"],
-  portfolio: "https://ahmedbelal31.github.io/portfolio/",
-};
-```
+<p align="center">
+  <img src="./assets/about-bento.svg" alt="About Ahmed Belal — Engineering Identity, Live Architecture Flow, and Core Principles" width="100%" />
+</p>
 
 ---
 
 ## Flagship Shipped Systems
 
-| Project | Track | Engineering Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **MyCIC** — Canadian International College | Mobile (`Flutter`) | 100K+ academic community, 50K+ Play downloads, stabilized daily bugs to months of zero issues, 4 roles (`Student · Instructor · Applicant · read-only Parent`) | [Play Store](https://play.google.com/store/apps/details?id=com.cic.mycic&hl=en&pli=1) · [App Store](https://apps.apple.com/eg/app/my-cic/id6471539081) |
-| **KINGS GYM** — Dual-Role Gym ERP & WFM | Full-Stack (`Flutter` + `Firebase` + `Supabase`) | 39 modules, 94+ screens, Owner & Trainer workspaces + Stealth Mode, 52 RBAC permissions (351-line Firestore Rules), automated payroll, 6 QR card templates, 41 unit tests | [GitHub Showcase](https://github.com/AhmedBelal31/KINGS-GYM) |
-| **Fitrix** — Fitness & Coaching Platform | Full-Stack (`Flutter` + `ASP.NET Core` + `SignalR`) | Dual Member & Trainer modes, custom workouts, body-composition analytics charts, live SignalR chat, offline-first Hive sync | [Play Store](https://play.google.com/store/apps/details?id=com.fitrix.gym) · [App Store](https://apps.apple.com/eg/app/fitrix-gym/id6814730715) |
-| **QueueFlow** — Queue & Appointment API | Backend (`.NET 11` / `ASP.NET Core`) | 10 vertical-slice modules, EF Core `RowVersion` optimistic concurrency, `BackgroundService` no-show worker, JWT + `actorId`, RFC 9110 `ProblemDetails`, Scalar OpenAPI | [GitHub](https://github.com/AhmedBelal31/Queue-Flow) · [Live App](https://queue-flow-eg.vercel.app) · [Scalar Docs](https://queueflow-api.runasp.net/scalar/v1) |
-| **Cadeau** — Social Gifting App | Mobile (`Flutter`) | 10K+ Play downloads, 103 reviews, modernized pre-null-safety legacy codebase & migrated media pipeline to Supabase Storage | [Play Store](https://play.google.com/store/apps/details?id=com.sindoapps.cadeau) · [App Store](https://apps.apple.com/eg/app/cadeau/id1461914644) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.cic.mycic&hl=en&pli=1">
+        <img src="./assets/projects/mycic.png" alt="MyCIC — Canadian International College Platform" width="100%" />
+      </a>
+      <h3>MyCIC — Canadian International College</h3>
+      <p>Large-scale university platform serving a <b>100K+ community</b> across two campuses. Stabilized daily crashes down to months of zero issues with <b>4 roles</b> (<code>Student · Instructor · Applicant · read-only Parent</code>).</p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.cic.mycic&hl=en&pli=1"><img src="https://img.shields.io/badge/Play%20Store-18181c?style=flat-square&logo=googleplay&logoColor=22C55E" alt="MyCIC Play Store" /></a>
+        <a href="https://apps.apple.com/eg/app/my-cic/id6471539081"><img src="https://img.shields.io/badge/App%20Store-18181c?style=flat-square&logo=apple&logoColor=f4efe6" alt="MyCIC App Store" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmedBelal31/KINGS-GYM">
+        <img src="./assets/projects/kings_gym.png" alt="KINGS GYM — Dual-Role Gym ERP & Trainer WFM" width="100%" />
+      </a>
+      <h3>KINGS GYM — Dual-Role Gym ERP &amp; WFM</h3>
+      <p>Commercial ERP with <b>39 modules &amp; 94+ screens</b>, isolated Owner/Trainer workspaces, Stealth Mode, <b>52 RBAC permissions</b> (351-line Firestore Rules), automated payroll, QR cards &amp; <b>41 unit tests</b>.</p>
+      <p>
+        <a href="https://github.com/AhmedBelal31/KINGS-GYM"><img src="https://img.shields.io/badge/GitHub%20Showcase-E86A33?style=flat-square&logo=github&logoColor=09090b" alt="KINGS GYM Showcase" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.fitrix.gym">
+        <img src="./assets/projects/fitrix.png" alt="Fitrix — Fitness & Personal Coaching Platform" width="100%" />
+      </a>
+      <h3>Fitrix — Fitness &amp; Coaching Platform</h3>
+      <p>Full-stack <b>Flutter + ASP.NET Core + SignalR</b> app with Member/Trainer dual modes, custom workout assignment, interactive body-composition charts, live chat &amp; offline-first Hive sync.</p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.fitrix.gym"><img src="https://img.shields.io/badge/Play%20Store-18181c?style=flat-square&logo=googleplay&logoColor=22C55E" alt="Fitrix Play Store" /></a>
+        <a href="https://apps.apple.com/eg/app/fitrix-gym/id6814730715"><img src="https://img.shields.io/badge/App%20Store-18181c?style=flat-square&logo=apple&logoColor=f4efe6" alt="Fitrix App Store" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AhmedBelal31/Queue-Flow">
+        <img src="./assets/projects/queueflow.svg" alt="QueueFlow — .NET 11 Queue & Appointment REST API" width="100%" />
+      </a>
+      <h3>QueueFlow — .NET 11 Queue &amp; Appointment API</h3>
+      <p>10-module vertical-slice <b>ASP.NET Core (.NET 11)</b> REST API featuring EF Core <code>RowVersion</code> optimistic concurrency, <code>BackgroundService</code> no-show worker, JWT + <code>actorId</code>, RFC 9110 errors &amp; Scalar OpenAPI.</p>
+      <p>
+        <a href="https://github.com/AhmedBelal31/Queue-Flow"><img src="https://img.shields.io/badge/GitHub-18181c?style=flat-square&logo=github&logoColor=f4efe6" alt="QueueFlow GitHub" /></a>
+        <a href="https://queue-flow-eg.vercel.app"><img src="https://img.shields.io/badge/Live%20App-22C55E?style=flat-square&logo=vercel&logoColor=09090b" alt="QueueFlow Live App" /></a>
+        <a href="https://queueflow-api.runasp.net/scalar/v1"><img src="https://img.shields.io/badge/Scalar%20Docs-E86A33?style=flat-square&logo=openapiinitiative&logoColor=09090b" alt="QueueFlow Scalar Docs" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-> **More shipped production apps:** **EDIN University** ([Play Store](https://play.google.com/store/apps/details?id=com.codenesslab.edin) · [App Store](https://apps.apple.com/eg/app/my-edin/id6760292852)) · **We Achieve** ([Play Store](https://play.google.com/store/apps/details?id=com.codenesslab.achievers) · [App Store](https://apps.apple.com/eg/app/we-achieve-achievers-network/id6759280454)) · **CIC Bus** ([Play Store](https://play.google.com/store/apps/details?id=com.zcic.cicbus&hl=en) · [App Store](https://apps.apple.com/eg/app/cic-bus/id6753695318))
+<p align="center">
+  <b>More Shipped Production Apps:</b>&nbsp;
+  <b>Cadeau</b> (10K+ Play · 103 reviews · Supabase) <a href="https://play.google.com/store/apps/details?id=com.sindoapps.cadeau">Play</a> · <a href="https://apps.apple.com/eg/app/cadeau/id1461914644">iOS</a> &nbsp;|&nbsp;
+  <b>EDIN University</b> <a href="https://play.google.com/store/apps/details?id=com.codenesslab.edin">Play</a> · <a href="https://apps.apple.com/eg/app/my-edin/id6760292852">iOS</a> &nbsp;|&nbsp;
+  <b>We Achieve</b> <a href="https://play.google.com/store/apps/details?id=com.codenesslab.achievers">Play</a> · <a href="https://apps.apple.com/eg/app/we-achieve-achievers-network/id6759280454">iOS</a> &nbsp;|&nbsp;
+  <b>CIC Bus</b> <a href="https://play.google.com/store/apps/details?id=com.zcic.cicbus&hl=en">Play</a> · <a href="https://apps.apple.com/eg/app/cic-bus/id6753695318">iOS</a>
+</p>
 
 ---
 
-## Dual-Track Engineering Stack
+## Engineering Toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,cs,dotnet,firebase,supabase,sqlite,git,githubactions,vscode,androidstudio,figma&perline=12" alt="Tech Stack Icons" />
 </p>
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Mobile & Cross-Platform** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) `BLoC / Cubit` · `Riverpod` · `GetX` · `Dio` · `Hive` · `Sqflite` · `Localization (AR RTL / EN)` |
-| **Backend & .NET** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET 11](https://img.shields.io/badge/.NET%2011-512BD4?style=flat-square&logo=dotnet&logoColor=white) `ASP.NET Core Web API` · `EF Core` · `LINQ` · `SQL Server` · `SignalR` · `JWT Auth` · `FluentValidation` · `Serilog` · `Scalar OpenAPI` |
-| **Cloud, Payments & DevOps** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) `Firestore Rules` · `FCM HTTP v1` · `Crashlytics` · `Fawry · Tap · Banque Misr · Stripe` · `Codemagic` · `Fastlane` · `GitHub Actions` · `Xcode / TestFlight` |
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Dual-Track Engineering Stack — Mobile, Backend .NET 11, Cloud Payments & CI/CD" width="100%" />
+</p>
 
 ---
 
