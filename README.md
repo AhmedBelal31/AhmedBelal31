@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://ahmedbelal31.github.io/portfolio/">
-  <img src="./assets/hero-banner.svg" alt="Ahmed Belal — Flutter Mobile Developer & Backend Developer (.NET)" width="100%" />
+  <img src="./assets/hero-banner.svg?v=2" alt="Ahmed Belal — Flutter Mobile Developer & Backend Developer (.NET)" width="100%" />
 </a>
 
 <br />
@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://ahmedbelal31.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ahmedbelal31.github.io-0284C7?style=for-the-badge&labelColor=0F172A&logo=googlechrome&logoColor=38BDF8" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ahmedbelal31.github.io-0369A1?style=for-the-badge&labelColor=0F172A&logo=googlechrome&logoColor=38BDF8" alt="Live Portfolio" />
   </a>
   <a href="https://ahmedbelal31.github.io/portfolio/Ahmed_Belal_(Flutter_Developer).pdf">
     <img src="https://img.shields.io/badge/FLUTTER%20CV-PDF-1E293B?style=for-the-badge&labelColor=0F172A&logo=flutter&logoColor=38BDF8" alt="Flutter Mobile CV" />
@@ -26,7 +26,7 @@
   <a href="mailto:ahmedbelal1.exe@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-1E293B?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=818CF8" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AhmedBelal31&color=0284C7&labelColor=0F172A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AhmedBelal31&color=1E293B&labelColor=0F172A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
 </div>
@@ -34,7 +34,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/about-bento.svg" alt="About Ahmed Belal — Engineering Identity, Live Architecture Flow, and Core Principles" width="100%" />
+  <img src="./assets/about-bento.svg?v=2" alt="About Ahmed Belal — Engineering Identity, Live Architecture Flow, and Core Principles" width="100%" />
 </p>
 
 ---
@@ -79,7 +79,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmedBelal31/Queue-Flow">
-        <img src="./assets/projects/queueflow.svg" alt="QueueFlow — .NET 11 Queue & Appointment REST API" width="100%" />
+        <img src="./assets/projects/queueflow.svg?v=2" alt="QueueFlow — .NET 11 Queue & Appointment REST API" width="100%" />
       </a>
       <h3>QueueFlow — .NET 11 Queue &amp; Appointment API</h3>
       <p>10-module vertical-slice <b>ASP.NET Core (.NET 11)</b> REST API featuring EF Core <code>RowVersion</code> optimistic concurrency, <code>BackgroundService</code> no-show worker, JWT + <code>actorId</code>, RFC 9110 errors &amp; Scalar OpenAPI.</p>
@@ -109,7 +109,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" alt="Dual-Track Engineering Stack — Mobile, Backend .NET 11, Cloud Payments & CI/CD" width="100%" />
+  <img src="./assets/tech-stack.svg?v=2" alt="Dual-Track Engineering Stack — Mobile, Backend .NET 11, Cloud Payments & CI/CD" width="100%" />
 </p>
 
 ---
@@ -156,6 +156,6 @@
 
 <div align="center">
   <a href="https://ahmedbelal31.github.io/portfolio/">
-    <img src="./assets/footer-banner.svg" alt="Visit Ahmed Belal's Portfolio" width="100%" />
+    <img src="./assets/footer-banner.svg?v=2" alt="Visit Ahmed Belal's Portfolio" width="100%" />
   </a>
 </div>
