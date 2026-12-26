@@ -7,26 +7,26 @@
 <br />
 
 <a href="https://ahmedbelal31.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=E86A33&center=true&vCenter=true&width=760&lines=Flutter+Mobile+Developer+%7C+100K%2B+Community+Users;ASP.NET+Core+(.NET+11)+Backend+Engineer;Clean+Architecture+%C2%B7+BLoC+%C2%B7+EF+Core+%C2%B7+SignalR;Shipping+Mobile+Apps+%26+Concurrent+REST+APIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Flutter+Mobile+Developer+%7C+100K%2B+Community+Users;ASP.NET+Core+(.NET+11)+Backend+Engineer;Clean+Architecture+%C2%B7+BLoC+%C2%B7+EF+Core+%C2%B7+SignalR;Shipping+Mobile+Apps+%26+Concurrent+REST+APIs" alt="Typing SVG" />
 </a>
 
 <p>
   <a href="https://ahmedbelal31.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ahmedbelal31.github.io-E86A33?style=for-the-badge&labelColor=111114&logo=googlechrome&logoColor=E86A33" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-ahmedbelal31.github.io-0284C7?style=for-the-badge&labelColor=0F172A&logo=googlechrome&logoColor=38BDF8" alt="Live Portfolio" />
   </a>
   <a href="https://ahmedbelal31.github.io/portfolio/Ahmed_Belal_(Flutter_Developer).pdf">
-    <img src="https://img.shields.io/badge/FLUTTER%20CV-PDF-18181c?style=for-the-badge&labelColor=111114&logo=flutter&logoColor=54C5F8" alt="Flutter Mobile CV" />
+    <img src="https://img.shields.io/badge/FLUTTER%20CV-PDF-1E293B?style=for-the-badge&labelColor=0F172A&logo=flutter&logoColor=38BDF8" alt="Flutter Mobile CV" />
   </a>
   <a href="https://ahmedbelal31.github.io/portfolio/Ahmed_Belal_(Backend_.NET_Developer).pdf">
-    <img src="https://img.shields.io/badge/.NET%20BACKEND%20CV-PDF-18181c?style=for-the-badge&labelColor=111114&logo=dotnet&logoColor=22C55E" alt="Backend .NET CV" />
+    <img src="https://img.shields.io/badge/.NET%20BACKEND%20CV-PDF-1E293B?style=for-the-badge&labelColor=0F172A&logo=dotnet&logoColor=818CF8" alt="Backend .NET CV" />
   </a>
   <a href="https://www.linkedin.com/in/ahmedbelal31">
-    <img src="https://img.shields.io/badge/LINKEDIN-ahmedbelal31-18181c?style=for-the-badge&labelColor=111114&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-ahmedbelal31-1E293B?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="mailto:ahmedbelal1.exe@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-18181c?style=for-the-badge&labelColor=111114&logo=gmail&logoColor=E5A93C" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-1E293B?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=818CF8" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AhmedBelal31&color=E86A33&labelColor=111114&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=AhmedBelal31&color=0284C7&labelColor=0F172A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
 </div>
@@ -50,8 +50,8 @@
       <h3>MyCIC — Canadian International College</h3>
       <p>Large-scale university platform serving a <b>100K+ community</b> across two campuses. Stabilized daily crashes down to months of zero issues with <b>4 roles</b> (<code>Student · Instructor · Applicant · read-only Parent</code>).</p>
       <p>
-        <a href="https://play.google.com/store/apps/details?id=com.cic.mycic&hl=en&pli=1"><img src="https://img.shields.io/badge/Play%20Store-18181c?style=flat-square&logo=googleplay&logoColor=22C55E" alt="MyCIC Play Store" /></a>
-        <a href="https://apps.apple.com/eg/app/my-cic/id6471539081"><img src="https://img.shields.io/badge/App%20Store-18181c?style=flat-square&logo=apple&logoColor=f4efe6" alt="MyCIC App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.cic.mycic&hl=en&pli=1"><img src="https://img.shields.io/badge/Play%20Store-1E293B?style=flat-square&logo=googleplay&logoColor=34D399" alt="MyCIC Play Store" /></a>
+        <a href="https://apps.apple.com/eg/app/my-cic/id6471539081"><img src="https://img.shields.io/badge/App%20Store-1E293B?style=flat-square&logo=apple&logoColor=F1F5F9" alt="MyCIC App Store" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -61,7 +61,7 @@
       <h3>KINGS GYM — Dual-Role Gym ERP &amp; WFM</h3>
       <p>Commercial ERP with <b>39 modules &amp; 94+ screens</b>, isolated Owner/Trainer workspaces, Stealth Mode, <b>52 RBAC permissions</b> (351-line Firestore Rules), automated payroll, QR cards &amp; <b>41 unit tests</b>.</p>
       <p>
-        <a href="https://github.com/AhmedBelal31/KINGS-GYM"><img src="https://img.shields.io/badge/GitHub%20Showcase-E86A33?style=flat-square&logo=github&logoColor=09090b" alt="KINGS GYM Showcase" /></a>
+        <a href="https://github.com/AhmedBelal31/KINGS-GYM"><img src="https://img.shields.io/badge/GitHub%20Showcase-0284C7?style=flat-square&logo=github&logoColor=F1F5F9" alt="KINGS GYM Showcase" /></a>
       </p>
     </td>
   </tr>
@@ -73,8 +73,8 @@
       <h3>Fitrix — Fitness &amp; Coaching Platform</h3>
       <p>Full-stack <b>Flutter + ASP.NET Core + SignalR</b> app with Member/Trainer dual modes, custom workout assignment, interactive body-composition charts, live chat &amp; offline-first Hive sync.</p>
       <p>
-        <a href="https://play.google.com/store/apps/details?id=com.fitrix.gym"><img src="https://img.shields.io/badge/Play%20Store-18181c?style=flat-square&logo=googleplay&logoColor=22C55E" alt="Fitrix Play Store" /></a>
-        <a href="https://apps.apple.com/eg/app/fitrix-gym/id6814730715"><img src="https://img.shields.io/badge/App%20Store-18181c?style=flat-square&logo=apple&logoColor=f4efe6" alt="Fitrix App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.fitrix.gym"><img src="https://img.shields.io/badge/Play%20Store-1E293B?style=flat-square&logo=googleplay&logoColor=34D399" alt="Fitrix Play Store" /></a>
+        <a href="https://apps.apple.com/eg/app/fitrix-gym/id6814730715"><img src="https://img.shields.io/badge/App%20Store-1E293B?style=flat-square&logo=apple&logoColor=F1F5F9" alt="Fitrix App Store" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -84,9 +84,9 @@
       <h3>QueueFlow — .NET 11 Queue &amp; Appointment API</h3>
       <p>10-module vertical-slice <b>ASP.NET Core (.NET 11)</b> REST API featuring EF Core <code>RowVersion</code> optimistic concurrency, <code>BackgroundService</code> no-show worker, JWT + <code>actorId</code>, RFC 9110 errors &amp; Scalar OpenAPI.</p>
       <p>
-        <a href="https://github.com/AhmedBelal31/Queue-Flow"><img src="https://img.shields.io/badge/GitHub-18181c?style=flat-square&logo=github&logoColor=f4efe6" alt="QueueFlow GitHub" /></a>
-        <a href="https://queue-flow-eg.vercel.app"><img src="https://img.shields.io/badge/Live%20App-22C55E?style=flat-square&logo=vercel&logoColor=09090b" alt="QueueFlow Live App" /></a>
-        <a href="https://queueflow-api.runasp.net/scalar/v1"><img src="https://img.shields.io/badge/Scalar%20Docs-E86A33?style=flat-square&logo=openapiinitiative&logoColor=09090b" alt="QueueFlow Scalar Docs" /></a>
+        <a href="https://github.com/AhmedBelal31/Queue-Flow"><img src="https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=F1F5F9" alt="QueueFlow GitHub" /></a>
+        <a href="https://queue-flow-eg.vercel.app"><img src="https://img.shields.io/badge/Live%20App-059669?style=flat-square&logo=vercel&logoColor=F1F5F9" alt="QueueFlow Live App" /></a>
+        <a href="https://queueflow-api.runasp.net/scalar/v1"><img src="https://img.shields.io/badge/Scalar%20Docs-6366F1?style=flat-square&logo=openapiinitiative&logoColor=F1F5F9" alt="QueueFlow Scalar Docs" /></a>
       </p>
     </td>
   </tr>
@@ -134,13 +134,13 @@
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=AhmedBelal31&show_icons=true&count_private=true&include_all_commits=true&bg_color=09090b&border_color=27272a&title_color=E86A33&icon_color=E5A93C&text_color=f4efe6&ring_color=E86A33&border_radius=12" alt="Ahmed Belal GitHub Stats" height="175" />
+<img src="https://github-readme-stats.vercel.app/api?username=AhmedBelal31&show_icons=true&count_private=true&include_all_commits=true&bg_color=0B0F19&border_color=1E293B&title_color=38BDF8&icon_color=818CF8&text_color=F1F5F9&ring_color=38BDF8&border_radius=12" alt="Ahmed Belal GitHub Stats" height="175" />
 &nbsp;
-<img src="https://streak-stats.demolab.com?user=AhmedBelal31&background=09090B&border=27272A&stroke=27272A&ring=E86A33&fire=E5A93C&currStreakNum=F4EFE6&sideNums=F4EFE6&currStreakLabel=E86A33&sideLabels=B6AFA3&dates=787268&border_radius=12" alt="Ahmed Belal GitHub Streak" height="175" />
+<img src="https://streak-stats.demolab.com?user=AhmedBelal31&background=0B0F19&border=1E293B&stroke=1E293B&ring=38BDF8&fire=818CF8&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="Ahmed Belal GitHub Streak" height="175" />
 
 <br /><br />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedBelal31&layout=compact&langs_count=8&bg_color=09090b&border_color=27272a&title_color=E86A33&text_color=f4efe6&border_radius=12" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedBelal31&layout=compact&langs_count=8&bg_color=0B0F19&border_color=1E293B&title_color=38BDF8&text_color=F1F5F9&border_radius=12" alt="Top Languages" height="165" />
 
 <br /><br />
 

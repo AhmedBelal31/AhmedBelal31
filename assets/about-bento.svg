@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="About Ahmed Belal — Engineering Identity Bento Grid">
   <defs>
-    <radialGradient id="bentoCopper" cx="12%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#E86A33" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#0d0d10" stop-opacity="0" />
+    <radialGradient id="bentoCyan" cx="12%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="bentoEmerald" cx="85%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#0d0d10" stop-opacity="0" />
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="bentoAmber" cx="85%" cy="82%" r="55%">
-      <stop offset="0%" stop-color="#E5A93C" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#0d0d10" stop-opacity="0" />
+    <radialGradient id="bentoIndigo" cx="85%" cy="82%" r="55%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="topCopperLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E86A33" />
-      <stop offset="100%" stop-color="#E5A93C" />
+    <linearGradient id="topCyanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
     <linearGradient id="topEmeraldLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22C55E" />
-      <stop offset="100%" stop-color="#38bdf8" />
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
     <clipPath id="leftCardClip">
       <rect x="0" y="0" width="716" height="370" rx="18" />
@@ -54,102 +54,102 @@
 
   <!-- Left Large Identity Card -->
   <g clip-path="url(#leftCardClip)">
-    <rect x="0" y="0" width="716" height="370" rx="18" fill="#0d0d10" />
-    <rect x="0" y="0" width="716" height="370" fill="url(#bentoCopper)" />
-    <rect x="0" y="0" width="716" height="3" fill="url(#topCopperLine)" />
+    <rect x="0" y="0" width="716" height="370" rx="18" fill="#0B0F19" />
+    <rect x="0" y="0" width="716" height="370" fill="url(#bentoCyan)" />
+    <rect x="0" y="0" width="716" height="3" fill="url(#topCyanLine)" />
 
-    <text x="34" y="42" fill="#E86A33" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ABOUT · ENGINEERING IDENTITY</text>
+    <text x="34" y="42" fill="#38BDF8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ABOUT · ENGINEERING IDENTITY</text>
 
-    <text x="34" y="84" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.6">Bridging Mobile Craft &amp;</text>
-    <text x="34" y="116" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.6">Concurrent <tspan fill="#E86A33">.NET Backends</tspan></text>
+    <text x="34" y="84" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.6">Bridging Mobile Craft &amp;</text>
+    <text x="34" y="116" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.6">Concurrent <tspan fill="#38BDF8">.NET Backends</tspan></text>
 
-    <text x="34" y="152" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">3+ years shipping production Flutter apps for 100K+ users across education, ERP,</text>
-    <text x="34" y="174" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">fitness &amp; social — paired with ASP.NET Core (.NET 11), EF Core, SQL Server &amp; SignalR.</text>
+    <text x="34" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">3+ years shipping production Flutter apps for 100K+ users across education, ERP,</text>
+    <text x="34" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">fitness &amp; social — paired with ASP.NET Core (.NET 11), EF Core, SQL Server &amp; SignalR.</text>
 
     <!-- Credential strip 1 -->
-    <rect x="34" y="198" width="648" height="44" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <circle cx="56" cy="220" r="4.5" fill="#E86A33" />
-    <text x="72" y="224" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Role</text>
-    <text x="162" y="224" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Flutter Developer @ CodenessLab · Freelance Mobile &amp; .NET</text>
+    <rect x="34" y="198" width="648" height="44" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="56" cy="220" r="4.5" fill="#38BDF8" />
+    <text x="72" y="224" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Role</text>
+    <text x="162" y="224" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Flutter Developer @ CodenessLab · Freelance Mobile &amp; .NET</text>
 
     <!-- Credential strip 2 -->
-    <rect x="34" y="252" width="648" height="44" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <circle cx="56" cy="274" r="4.5" fill="#E5A93C" />
-    <text x="72" y="278" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Education</text>
-    <text x="162" y="278" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">B.Sc. CS, Menoufia Univ. (GPA 3.1/4.0 · Excellent Grad Project)</text>
+    <rect x="34" y="252" width="648" height="44" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="56" cy="274" r="4.5" fill="#818CF8" />
+    <text x="72" y="278" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Education</text>
+    <text x="162" y="278" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">B.Sc. CS, Menoufia Univ. (GPA 3.1/4.0 · Excellent Grad Project)</text>
 
     <!-- Credential strip 3 -->
-    <rect x="34" y="306" width="648" height="44" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <circle cx="56" cy="328" r="4.5" fill="#22C55E" />
-    <text x="72" y="332" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Diploma</text>
-    <text x="162" y="332" fill="#b6afa3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">ASP.NET Core API Diploma (Metigator) · Production-Ready APIs</text>
+    <rect x="34" y="306" width="648" height="44" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="56" cy="328" r="4.5" fill="#34D399" />
+    <text x="72" y="332" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Diploma</text>
+    <text x="162" y="332" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">ASP.NET Core API Diploma (Metigator) · Production-Ready APIs</text>
   </g>
-  <rect x="0.5" y="0.5" width="715" height="369" rx="18" fill="none" stroke="#27272a" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="715" height="369" rx="18" fill="none" stroke="#1E293B" stroke-width="1" />
 
   <!-- Right Top Card: Live End-to-End Architecture Flow -->
   <g clip-path="url(#topRightClip)">
-    <rect x="736" y="0" width="464" height="180" rx="18" fill="#0d0d10" />
+    <rect x="736" y="0" width="464" height="180" rx="18" fill="#0B0F19" />
     <rect x="736" y="0" width="464" height="180" fill="url(#bentoEmerald)" />
     <rect x="736" y="0" width="464" height="3" fill="url(#topEmeraldLine)" />
 
-    <text x="762" y="36" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">END-TO-END ARCHITECTURE</text>
-    <circle class="live-dot" cx="1126" cy="32" r="3.8" fill="#22C55E" />
-    <text x="1136" y="36" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700">LIVE</text>
+    <text x="762" y="36" fill="#34D399" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">END-TO-END ARCHITECTURE</text>
+    <circle class="live-dot" cx="1126" cy="32" r="3.8" fill="#34D399" />
+    <text x="1136" y="36" fill="#34D399" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700">LIVE</text>
 
     <!-- Node 1: Flutter Client -->
-    <rect x="762" y="58" width="114" height="68" rx="11" fill="#15151a" stroke="#E86A33" stroke-opacity="0.5" stroke-width="1" />
-    <text x="819" y="88" text-anchor="middle" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Flutter</text>
-    <text x="819" y="108" text-anchor="middle" fill="#E86A33" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">iOS &amp; Android</text>
+    <rect x="762" y="58" width="114" height="68" rx="11" fill="#111827" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
+    <text x="819" y="88" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Flutter</text>
+    <text x="819" y="108" text-anchor="middle" fill="#38BDF8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">iOS &amp; Android</text>
 
     <!-- Connector 1 -->
-    <line x1="876" y1="92" x2="911" y2="92" stroke="#3f3f46" stroke-width="2" />
-    <rect class="pkt-a" x="876" y="89" width="8" height="6" rx="3" fill="#E86A33" />
+    <line x1="876" y1="92" x2="911" y2="92" stroke="#334155" stroke-width="2" />
+    <rect class="pkt-a" x="876" y="89" width="8" height="6" rx="3" fill="#38BDF8" />
 
     <!-- Node 2: .NET 11 API -->
-    <rect x="911" y="58" width="114" height="68" rx="11" fill="#15151a" stroke="#22C55E" stroke-opacity="0.5" stroke-width="1" />
-    <text x="968" y="88" text-anchor="middle" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">.NET 11 API</text>
-    <text x="968" y="108" text-anchor="middle" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">REST · SignalR</text>
+    <rect x="911" y="58" width="114" height="68" rx="11" fill="#111827" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+    <text x="968" y="88" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">.NET 11 API</text>
+    <text x="968" y="108" text-anchor="middle" fill="#818CF8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">REST · SignalR</text>
 
     <!-- Connector 2 -->
-    <line x1="1025" y1="92" x2="1060" y2="92" stroke="#3f3f46" stroke-width="2" />
-    <rect class="pkt-b" x="1025" y="89" width="8" height="6" rx="3" fill="#22C55E" />
+    <line x1="1025" y1="92" x2="1060" y2="92" stroke="#334155" stroke-width="2" />
+    <rect class="pkt-b" x="1025" y="89" width="8" height="6" rx="3" fill="#818CF8" />
 
     <!-- Node 3: SQL / Firestore -->
-    <rect x="1060" y="58" width="114" height="68" rx="11" fill="#15151a" stroke="#E5A93C" stroke-opacity="0.5" stroke-width="1" />
-    <text x="1117" y="88" text-anchor="middle" fill="#f4efe6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Data Layer</text>
-    <text x="1117" y="108" text-anchor="middle" fill="#E5A93C" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">SQL · Firestore</text>
+    <rect x="1060" y="58" width="114" height="68" rx="11" fill="#111827" stroke="#34D399" stroke-opacity="0.55" stroke-width="1" />
+    <text x="1117" y="88" text-anchor="middle" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Data Layer</text>
+    <text x="1117" y="108" text-anchor="middle" fill="#34D399" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">SQL · Firestore</text>
 
-    <rect x="762" y="140" width="412" height="24" rx="7" fill="#141418" />
-    <text x="968" y="156" text-anchor="middle" fill="#9a9389" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">Clean Arch · BLoC · SignalR · RowVersion · RBAC</text>
+    <rect x="762" y="140" width="412" height="24" rx="7" fill="#0F172A" />
+    <text x="968" y="156" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">Clean Arch · BLoC · SignalR · RowVersion · RBAC</text>
   </g>
-  <rect x="736.5" y="0.5" width="463" height="179" rx="18" fill="none" stroke="#27272a" stroke-width="1" />
+  <rect x="736.5" y="0.5" width="463" height="179" rx="18" fill="none" stroke="#1E293B" stroke-width="1" />
 
   <!-- Right Bottom Card: Core Engineering Pillars -->
   <g clip-path="url(#botRightClip)">
-    <rect x="736" y="198" width="464" height="172" rx="18" fill="#0d0d10" />
-    <rect x="736" y="198" width="464" height="172" fill="url(#bentoAmber)" />
+    <rect x="736" y="198" width="464" height="172" rx="18" fill="#0B0F19" />
+    <rect x="736" y="198" width="464" height="172" fill="url(#bentoIndigo)" />
 
-    <text x="762" y="230" fill="#E5A93C" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">CORE PRINCIPLES</text>
+    <text x="762" y="230" fill="#818CF8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">CORE PRINCIPLES</text>
 
     <!-- Tile 01 -->
-    <rect x="762" y="244" width="200" height="52" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <text x="776" y="266" fill="#E86A33" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01 · Clean Architecture</text>
-    <text x="776" y="284" fill="#a19a90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">Presentation / Domain / Data</text>
+    <rect x="762" y="244" width="200" height="52" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <text x="776" y="266" fill="#38BDF8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">01 · Clean Architecture</text>
+    <text x="776" y="284" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">Presentation / Domain / Data</text>
 
     <!-- Tile 02 -->
-    <rect x="974" y="244" width="200" height="52" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <text x="988" y="266" fill="#22C55E" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02 · Zero-Crash Quality</text>
-    <text x="988" y="284" fill="#a19a90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">Crashlytics · 41+ Unit Tests</text>
+    <rect x="974" y="244" width="200" height="52" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <text x="988" y="266" fill="#34D399" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">02 · Zero-Crash Quality</text>
+    <text x="988" y="284" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">Crashlytics · 41+ Unit Tests</text>
 
     <!-- Tile 03 -->
-    <rect x="762" y="306" width="200" height="52" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <text x="776" y="328" fill="#E5A93C" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03 · Concurrency-Safe</text>
-    <text x="776" y="346" fill="#a19a90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">RowVersion · Unique Indexes</text>
+    <rect x="762" y="306" width="200" height="52" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <text x="776" y="328" fill="#818CF8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">03 · Concurrency-Safe</text>
+    <text x="776" y="346" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">RowVersion · Unique Indexes</text>
 
     <!-- Tile 04 -->
-    <rect x="974" y="306" width="200" height="52" rx="10" fill="#15151a" stroke="#27272e" stroke-width="1" />
-    <text x="988" y="328" fill="#f4efe6" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">04 · Automated CI/CD</text>
-    <text x="988" y="346" fill="#a19a90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">Fastlane · Codemagic · Actions</text>
+    <rect x="974" y="306" width="200" height="52" rx="10" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <text x="988" y="328" fill="#F1F5F9" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">04 · Automated CI/CD</text>
+    <text x="988" y="346" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11">Fastlane · Codemagic · Actions</text>
   </g>
-  <rect x="736.5" y="198.5" width="463" height="171" rx="18" fill="none" stroke="#27272a" stroke-width="1" />
+  <rect x="736.5" y="198.5" width="463" height="171" rx="18" fill="none" stroke="#1E293B" stroke-width="1" />
 </svg>
